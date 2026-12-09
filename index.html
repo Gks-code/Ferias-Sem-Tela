@@ -5,7 +5,23 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Férias Sem Tela – Atividades para imprimir</title>
 <meta name="description" content="Mais de 100 atividades para imprimir e entreter crianças de 4 a 10 anos nas férias, longe do celular.">
-<!-- PIXEL DA META: cole aqui o código do pixel (PageView) -->
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1176421815418221');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1176421815418221&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
@@ -239,7 +255,7 @@
           <li class="off">4 bônus</li>
         </ul>
         <div class="price">R$ 9<small>,90</small></div>
-        <a class="btn alt" href="https://pay.kiwify.com.br/GnaOyKN">Quero o básico</a>
+        <a class="btn alt" href="https://pay.kiwify.com.br/GnaOyKN" onclick="fbq('track','InitiateCheckout',{value:9.90,currency:'BRL',content_name:'Kit Basico'})">Quero o básico</a>
       </div>
       <div class="plan best">
         <h3>Kit Completo</h3>
@@ -252,7 +268,7 @@
           <li>Bônus 4: Certificado de "Mestre das Férias"</li>
         </ul>
         <div class="price">R$ 15<small>,90</small></div>
-        <a class="btn" href="https://pay.kiwify.com.br/3fAt59t">Quero o completo</a>
+        <a class="btn" href="https://pay.kiwify.com.br/3fAt59t" onclick="fbq('track','InitiateCheckout',{value:15.90,currency:'BRL',content_name:'Kit Completo'})">Quero o completo</a>
       </div>
     </div>
   </div>
